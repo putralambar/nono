@@ -1,0 +1,111 @@
+- id: programs
+  title: Programs
+  icon: project
+  items:
+  - title: My Archive
+    url: /
+    icon: home
+  - title: Profile
+    url: /about/
+    icon: profile
+  - title: Research
+    url: /research/
+    icon: research
+  - title: Projects
+    url: /projects/
+    icon: project
+- id: documents
+  title: Documents
+  icon: folder
+  items:
+  - title: Publications
+    url: /publications/
+    icon: paper
+  - title: Books
+    url: /books/
+    icon: books
+  - title: Articles
+    url: /articles/
+    icon: note
+  - title: Lecture Notes
+    url: /teaching/
+    icon: book
+  - title: Prompts
+    url: /prompts/
+    icon: prompt
+- id: games
+  title: Games
+  icon: games
+  items:
+  - title: Game Room
+    url: /games/
+    icon: games
+  - title: Signal Sweep
+    url: /games/signal-sweep/
+    icon: signal
+  - title: Data Trail
+    url: /games/data-trail/
+    icon: trail
+  - title: Memory Tiles
+    url: /games/memory-tiles/
+    icon: memory
+- id: settings
+  title: Settings
+  icon: settings
+  items:
+  - title: Desktop settings
+    url: /settings/
+    icon: settings
+    system: true
+  - title: Screen saver preview
+    action: screensaver-preview
+    icon: settings
+  - title: Arrange icons
+    action: reset-icons
+    icon: folder
+  - title: Align to grid
+    action: align-icons
+    icon: folder
+- id: find
+  title: Find
+  icon: search
+  items:
+  - title: Search archive
+    search: true
+    icon: search
+  - title: Publications
+    url: /publications/
+    icon: paper
+  - title: Books
+    url: /books/
+    icon: books
+  - title: Prompts
+    url: /prompts/
+    icon: prompt
+- id: help
+  title: Help
+  icon: help
+  items:
+  - title: Desktop guide
+    url: /help/
+    icon: help
+    system: true
+  - title: Contact
+    url: /contact/
+    icon: mail
+- id: windows
+  title: Window tools
+  icon: home
+  items:
+  - title: Show desktop
+    action: show-desktop
+    icon: home
+  - title: Cascade windows
+    action: cascade
+    icon: folder
+  - title: Tile windows
+    action: tile
+    icon: project
+  - title: Close all windows
+    action: close-all
+    icon: home

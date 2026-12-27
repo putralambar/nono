@@ -1,0 +1,33 @@
+title: "Nono Heryana"
+description: "Academic home of Nono Heryana: research, publications, and teaching."
+lang: id
+url: ""
+baseurl: ""
+timezone: Asia/Jakarta
+markdown: kramdown
+permalink: /articles/:year/:month/:day/:title/
+collections:
+  notes:
+    output: true
+    permalink: /teaching/:name/
+  books:
+    output: true
+    permalink: /books/:name/
+  prompts:
+    output: true
+    permalink: /prompts/:name/
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: document, section: articles}
+  - scope: {path: "", type: notes}
+    values: {layout: document, section: teaching}
+  - scope: {path: "", type: books}
+    values: {layout: document, section: books}
+  - scope: {path: "", type: projects}
+    values: {layout: document, section: projects}
+  - scope: {path: "", type: prompts}
+    values: {layout: prompt, section: prompts}
+exclude: [README.md, SOURCES.md, TESTING.md, Gemfile, Gemfile.lock, tests, vendor, .github]

@@ -1,0 +1,7 @@
+---
+layout: default
+title: Game Room
+section: games
+---
+<div class="page-heading game-room-heading"><h1>Game Room</h1></div>
+<div class="game-room-list">{% for game in site.data.games %}<a href="{{ game.url | relative_url }}"><img src="{{ '/assets/img/' | append: game.icon | append: '.png' | relative_url }}" alt=""><div><strong>{{ game.title }}</strong><p>{{ game.description }}</p></div><span class="retro-button">Play ↗</span></a>{% endfor %}</div>

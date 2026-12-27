@@ -1,0 +1,8 @@
+---
+layout: null
+---
+[
+{% assign docs = site.posts | concat: site.notes | concat: site.projects | concat: site.books | concat: site.prompts %}{% for doc in docs %}
+{"title": {{ doc.title | jsonify }}, "description": {{ doc.description | jsonify }}, "category": {{ doc.category | default: doc.collection | jsonify }}, "tags": {{ doc.tags | jsonify }}, "text": {{ doc.prompt | jsonify }}, "url": {{ doc.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]

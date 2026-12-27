@@ -1,0 +1,15 @@
+- title: Signal Sweep
+  url: /games/signal-sweep/
+  icon: signal
+  genre: Logic puzzle
+  description: Temukan seluruh sinyal aman dengan menghindari sel interferensi.
+- title: Data Trail
+  url: /games/data-trail/
+  icon: trail
+  genre: Grid arcade
+  description: Kumpulkan paket data dan jaga jalur dari tabrakan firewall.
+- title: Memory Tiles
+  url: /games/memory-tiles/
+  icon: memory
+  genre: Matching puzzle
+  description: Temukan pasangan ikon dengan jumlah langkah seminimal mungkin.

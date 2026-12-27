@@ -1,0 +1,9 @@
+---
+layout: default
+title: Books
+section: books
+---
+<div class="page-heading"><h1>Books</h1><div class="button-row"><a class="retro-button" href="{{ site.data.profile.sinta }}/?view=books" target="_blank" rel="noopener">SINTA Books ↗</a></div></div>
+<div class="pub-toolbar book-toolbar"><label>Cari buku<input type="search" data-ui="book-query" placeholder="Judul, ISBN, penerbit"></label><label>Tahun<select data-ui="book-year"><option value="">Semua tahun</option></select></label><button class="retro-button" type="button" data-ui="book-reset">Reset</button></div>
+<p data-ui="book-status" class="meta" aria-live="polite">{{ site.books.size }} buku</p>
+<div class="book-catalog" data-ui="books-list">{% for book in site.books %}<article class="book-record" data-book-year="{{ book.year }}"><div class="book-record-art"><img src="{{ '/assets/img/books.png' | relative_url }}" alt=""><span>{{ book.year }}</span></div><div class="book-record-content"><h2><a href="{{ book.url | relative_url }}">{{ book.title | escape }}</a></h2><p class="book-credit">{{ book.author_credit | escape }}</p><p class="book-metadata"><strong>{{ book.publisher | escape }}</strong> · ISBN {{ book.isbn | escape }}</p><p>{{ book.description | escape }}</p><div class="button-row"><a class="retro-button" href="{{ book.url | relative_url }}">Book details →</a><a class="retro-button" href="{{ book.source | escape }}" target="_blank" rel="noopener">{{ book.source_label | escape }} ↗</a></div></div></article>{% endfor %}</div>

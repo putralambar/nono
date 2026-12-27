@@ -1,0 +1,5 @@
+---
+layout: default
+---
+<div class="document-head"><a class="crumb" href="{{ '/' | append: page.section | append: '/' | relative_url }}">← Kembali ke folder</a><div class="eyebrow">{{ page.category | default: page.section }}</div><h1>{{ page.title | escape }}</h1>{% if page.date %}<p class="meta">{{ page.date | date: "%d %B %Y" }}</p>{% endif %}{% if page.status %}<span class="badge">{{ page.status }}</span>{% endif %}</div>
+<article class="document-body">{{ content }}</article>

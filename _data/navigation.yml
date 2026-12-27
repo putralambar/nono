@@ -1,0 +1,11 @@
+- {id: home, title: My Archive, label: Beranda, url: "/", icon: home}
+- {id: about, title: Profile, label: Profil, url: "/about/", icon: profile}
+- {id: research, title: Research, label: Penelitian, url: "/research/", icon: research}
+- {id: publications, title: Publications, label: Publikasi, url: "/publications/", icon: paper}
+- {id: books, title: Books, label: Buku, url: "/books/", icon: books}
+- {id: articles, title: Articles, label: Artikel, url: "/articles/", icon: note}
+- {id: projects, title: Projects, label: Proyek, url: "/projects/", icon: project}
+- {id: teaching, title: Lecture Notes, label: Materi kuliah, url: "/teaching/", icon: book}
+- {id: contact, title: Contact, label: Kontak, url: "/contact/", icon: mail}
+- {id: prompts, title: Prompts, label: Prompt, url: "/prompts/", icon: prompt}
+- {id: games, title: Games, label: Permainan, url: "/games/", icon: games}

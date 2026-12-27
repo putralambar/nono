@@ -1,0 +1,7 @@
+---
+layout: default
+title: Lecture Notes
+section: teaching
+---
+<div class="page-heading"><h1>Lecture notes</h1></div>
+<div class="file-list large">{% for note in site.notes %}<a href="{{ note.url | relative_url }}"><img src="{{ '/assets/img/book.png' | relative_url }}" alt=""><div><span class="eyebrow">{{ note.category | escape }}</span><strong>{{ note.title | escape }}</strong><small>{{ note.description | escape }}</small></div><span>Open ›</span></a>{% endfor %}</div>

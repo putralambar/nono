@@ -1,0 +1,13 @@
+---
+layout: default
+title: Desktop settings
+section: settings
+---
+<div class="settings-sheet">
+  <div class="settings-header"><img src="{{ '/assets/img/settings.png' | relative_url }}" alt=""><div><h1>Desktop settings</h1></div></div>
+  <fieldset><legend>Wallpaper</legend><div class="wallpaper-swatches"><label><input type="radio" name="wallpaper" value="lagoon" data-wallpaper-choice><span class="swatch lagoon"></span>Lagoon</label><label><input type="radio" name="wallpaper" value="slate" data-wallpaper-choice><span class="swatch slate"></span>Slate</label><label><input type="radio" name="wallpaper" value="charcoal" data-wallpaper-choice><span class="swatch charcoal"></span>Graphite</label><label><input type="radio" name="wallpaper" value="sand" data-wallpaper-choice><span class="swatch sand"></span>Sand</label></div></fieldset>
+  <fieldset><legend>Desktop icons</legend><div class="button-row"><button type="button" class="retro-button" data-action="reset-icons">Default order</button><button type="button" class="retro-button" data-action="sort-icons">Sort by name</button><button type="button" class="retro-button" data-action="align-icons">Align to grid</button></div></fieldset>
+  <fieldset><legend>Screen saver</legend><div class="saver-options"><label>Screen saver<select data-ui="saver-mode"><option value="stars">Star Drift</option><option value="ribbons">Aurora Lines</option><option value="mosaic">Mosaic Bloom</option><option value="blank">Blank screen</option><option value="off">None (disabled)</option></select></label><label>Wait<select data-ui="saver-delay"><option value="10">10 seconds</option><option value="30">30 seconds</option><option value="60">1 minute</option><option value="180">3 minutes</option><option value="300">5 minutes</option><option value="600">10 minutes</option><option value="900">15 minutes</option></select></label><button type="button" class="retro-button" data-ui="saver-preview">Preview</button></div><p class="saver-hint">Gerakkan mouse atau tekan tombol untuk keluar.</p></fieldset>
+  <fieldset><legend>Accessibility</legend><label class="settings-check"><input type="checkbox" data-ui="contrast-choice"> High contrast</label><label class="settings-check"><input type="checkbox" data-ui="text-choice"> Larger text</label></fieldset>
+  <div class="settings-footer"><span data-ui="settings-message" aria-live="polite">Pengaturan tersimpan.</span><button type="button" class="retro-button" data-window="close">OK</button></div>
+</div>

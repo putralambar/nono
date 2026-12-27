@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'id' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta name="theme-color" content="#146c70">
+<script>document.documentElement.classList.add("js-enabled");</script>
+<link rel="icon" type="image/png" href="{{ '/assets/img/home.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/desktop.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/windows.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/retro-shell.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/games.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/screensaver.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/prompts.css' | relative_url }}">
+<script defer src="{{ '/assets/js/bibtex.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/window-geometry.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/desktop-icons.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/window-memory.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/retro-chrome.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/games.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/screensaver.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/prompts.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/desktop.js' | relative_url }}"></script>
+</head>
+<body data-section="{{ page.section | default: 'home' }}" data-home="{{ '/' | relative_url }}" data-bib="{{ '/assets/bib/publications.bib' | relative_url }}" data-publications="{{ '/publications/' | relative_url }}" data-search="{{ '/search.json' | relative_url }}" data-icons="{{ '/assets/img/' | relative_url }}">
+<a class="skip-link" href="#content">Lewati navigasi</a>
+<div class="desktop" id="desktop" tabindex="-1">
+
+  <nav class="desktop-icons" aria-label="Pintasan desktop" title="Double-click untuk membuka; tarik ikon untuk memindahkan">
+  {% for item in site.data.navigation %}
+  <a href="{{ item.url | relative_url }}" data-section="{{ item.id }}" data-title="{{ item.title }}" data-icon="{{ item.icon }}" draggable="false" {% if page.section == item.id %}aria-current="page"{% endif %}><img src="{{ '/assets/img/' | append: item.icon | append: '.png' | relative_url }}" alt=""><span>{{ item.title }}</span></a>
+  {% endfor %}
+  <button type="button" class="desktop-search" data-open-search data-section="search"><img src="{{ '/assets/img/search.png' | relative_url }}" alt=""><span>Search</span></button>
+  </nav>
+  <div class="window-layer" id="window-layer">
+    <section class="workspace window app-window" data-initial-window data-title="{{ page.title | escape }}" data-section="{{ page.section | default: 'home' }}" aria-label="{{ page.title | escape }}">
+      <div class="titlebar" data-drag-handle><span class="title-caption"><button type="button" class="window-system-button" data-system-menu aria-haspopup="menu" aria-label="Window menu" title="Window menu"><img class="window-icon" src="{{ '/assets/img/home.png' | relative_url }}" alt=""></button><span data-title-text>{{ page.title | escape }}</span></span><div class="window-actions"><button type="button" data-window="minimize" aria-label="Minimize" title="Minimize"><span aria-hidden="true">_</span></button><button type="button" data-window="maximize" aria-label="Maximize" title="Maximize"><span aria-hidden="true">□</span></button><button type="button" data-window="close" aria-label="Close window" title="Close"><span aria-hidden="true">×</span></button></div></div>
+      <div class="menubar"><button type="button" data-menu="file" aria-expanded="false">File</button><button type="button" data-menu="view" aria-expanded="false">View</button><button type="button" data-menu="help" aria-expanded="false">Help</button>
+        <div class="dropdown menu-drop" data-menu-panel="file" hidden><a href="{{ '/' | relative_url }}">Buka Desktop</a><button type="button" data-open-search>Cari...</button><a href="{{ '/assets/bib/publications.bib' | relative_url }}" download>Download BibTeX</a><div class="menu-separator"></div><button type="button" data-window="close">Close window</button></div>
+        <div class="dropdown menu-drop" data-menu-panel="view" hidden><button type="button" data-window="maximize">Maximize / Restore</button><button type="button" data-action="contrast">Toggle high contrast</button><button type="button" data-action="text-size">Ubah ukuran teks</button></div>
+        <div class="dropdown menu-drop" data-menu-panel="help" hidden><a href="{{ '/about/' | relative_url }}">Tentang pemilik situs</a><a href="{{ '/contact/' | relative_url }}">Kontak &amp; kolaborasi</a></div>
+      </div>
+      <div class="toolbar"><a class="tool" href="{{ '/' | relative_url }}" title="Beranda"><span class="tool-symbol">⌂</span>Home</a><button type="button" class="tool" data-go-parent><span class="tool-symbol">↑</span>Up</button><button type="button" class="tool" data-open-search><span class="tool-symbol">⌕</span>Search</button><div class="address"><span>Address</span><div class="inset" data-address><img src="{{ '/assets/img/folder.png' | relative_url }}" alt=""><span data-address-text>NH:\{{ page.section | default: 'home' | capitalize }}{% if page.layout == 'document' %}\{{ page.title | escape }}{% endif %}</span></div></div></div>
+      <main id="content" class="paper window-content" tabindex="-1">{{ content }}</main>
+      <div class="statusbar"><span data-window-status>Ready</span></div>
+      <div class="resize-grip" data-resize-handle aria-hidden="true"></div>
+    </section>
+  </div>
+</div>
+<footer class="taskbar">
+  <div class="start-wrap"><button id="start-button" type="button" aria-expanded="false"><img src="{{ '/assets/img/nh-start.png' | relative_url }}" alt=""> Start</button>
+  <nav id="start-menu" class="dropdown" aria-label="Start menu" hidden><div class="start-rail" aria-hidden="true">Nono Desktop</div><div class="start-items">
+  <strong>Nono Desktop</strong>
+  {% for group in site.data.start_menu %}
+  <div class="start-group"><button type="button" class="start-group-button" data-start-submenu="{{ group.id }}" aria-expanded="false" aria-haspopup="true"><img src="{{ '/assets/img/' | append: group.icon | append: '.png' | relative_url }}" alt=""><span>{{ group.title }}</span><b aria-hidden="true">▶</b></button>
+    <div class="start-submenu" data-start-panel="{{ group.id }}" aria-label="{{ group.title }}" hidden>
+      {% for item in group.items %}{% if item.url %}<a href="{{ item.url | relative_url }}" {% if item.system %}data-system-link{% endif %}><img src="{{ '/assets/img/' | append: item.icon | append: '.png' | relative_url }}" alt="">{{ item.title }}</a>{% endif %}{% if item.action %}<button type="button" data-action="{{ item.action }}"><img src="{{ '/assets/img/' | append: item.icon | append: '.png' | relative_url }}" alt="">{{ item.title }}</button>{% endif %}{% if item.search %}<button type="button" data-open-search><img src="{{ '/assets/img/' | append: item.icon | append: '.png' | relative_url }}" alt="">{{ item.title }}</button>{% endif %}{% endfor %}
+    </div>
+  </div>{% endfor %}
+  <div class="menu-separator"></div><button type="button" class="start-exit" data-action="show-desktop"><img src="{{ '/assets/img/home.png' | relative_url }}" alt="">Return to desktop</button></div></nav></div>
+  <button type="button" id="show-desktop" title="Show desktop" aria-label="Show desktop"><img src="{{ '/assets/img/home.png' | relative_url }}" alt=""></button>
+  <div class="task-windows" id="task-windows" role="group" aria-label="Jendela yang terbuka"></div>
+  <div class="system-tray"><button type="button" id="tray-clock" title="Date and time" aria-label="Date and time" aria-expanded="false"><img src="{{ '/assets/img/calendar.png' | relative_url }}" alt=""><time id="clock" aria-label="Waktu di Karawang">WIB</time></button></div>
+</footer>
+<div id="context-menu" class="retro-context-menu" role="menu" aria-label="Context menu" hidden></div>
+<aside id="calendar-panel" class="retro-calendar" aria-label="Calendar" hidden><div class="calendar-title"><strong id="calendar-date"></strong><button type="button" data-calendar-close aria-label="Close calendar">×</button></div><div class="calendar-controls"><button type="button" data-calendar-prev aria-label="Previous month">◄</button><b id="calendar-month"></b><button type="button" data-calendar-next aria-label="Next month">►</button></div><div id="calendar-grid" class="calendar-grid"></div><p>Asia/Jakarta · WIB</p></aside>
+<template id="search-template"><div class="page-heading compact-heading"><h1>Search</h1></div><div class="search-inner"><label for="global-search">Search archive</label><div class="search-input-row"><input id="global-search" data-ui="global-search" type="search" placeholder="Contoh: systemic risk, jaringan, Python"><button type="button" class="retro-button" data-ui="search-clear">Clear</button></div><p data-ui="search-status" class="meta" aria-live="polite">Masukkan kata kunci.</p><div data-ui="search-results" class="search-results"></div></div></template>
+<div id="screensaver" role="dialog" aria-modal="true" aria-label="Screen saver. Gerakkan mouse atau tekan tombol untuk kembali." tabindex="-1" hidden><canvas aria-hidden="true"></canvas></div>
+<noscript><div class="noscript-notice">JavaScript dinonaktifkan. Halaman tetap dapat dibuka melalui pintasan, tetapi fitur desktop multi-jendela memerlukan JavaScript.</div></noscript>
+</body></html>

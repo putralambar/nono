@@ -1,0 +1,18 @@
+---
+layout: default
+title: Prompts
+section: prompts
+---
+<div class="page-heading"><h1>Prompts</h1></div>
+<div class="pub-toolbar prompt-toolbar"><label>Search prompts<input data-ui="prompt-search" type="search" placeholder="Judul, kategori, kata kunci"></label><label>Category<select data-ui="prompt-category"><option value="">All categories</option></select></label><button type="button" class="retro-button" data-ui="prompt-reset">Reset</button></div>
+<p class="meta" data-ui="prompt-status" aria-live="polite">{{ site.prompts.size }} prompts</p>
+<div class="prompt-catalog" data-ui="prompt-catalog">
+{% for prompt in site.prompts %}
+<article class="prompt-record" data-prompt-category="{{ prompt.category | escape }}">
+  <img class="prompt-icon" src="{{ '/assets/img/prompt.png' | relative_url }}" alt="">
+  <div class="prompt-record-content"><span class="badge">{{ prompt.category | escape }}</span><h2><a href="{{ prompt.url | relative_url }}">{{ prompt.title | escape }}</a></h2><p>{{ prompt.description | escape }}</p>{% if prompt.tags %}<p class="prompt-tags">{{ prompt.tags | escape }}</p>{% endif %}
+  <div class="button-row"><button class="retro-button" type="button" data-prompt-copy>Copy prompt</button><a class="retro-button" href="{{ prompt.url | relative_url }}">Open →</a><span class="prompt-copy-status" data-prompt-status aria-live="polite"></span></div>
+  <textarea class="prompt-text prompt-copy-source" data-prompt-text aria-label="Prompt text" readonly hidden>{{ prompt.prompt | escape }}</textarea></div>
+</article>
+{% endfor %}
+</div>

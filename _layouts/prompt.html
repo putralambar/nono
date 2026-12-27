@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<div class="document-head prompt-document-head"><a class="crumb" href="{{ '/prompts/' | relative_url }}">← Prompts</a><div class="eyebrow">{{ page.category | escape }}</div><h1>{{ page.title | escape }}</h1><p class="meta">{{ page.author | default: 'Nono Heryana' | escape }}{% if page.tags %} · {{ page.tags | escape }}{% endif %}</p></div>
+<section class="prompt-detail" data-prompt-detail>
+<div class="button-row prompt-actions"><button type="button" class="retro-button primary" data-prompt-copy>Copy prompt</button><button type="button" class="retro-button" data-prompt-download>↓ Download TXT</button><span class="prompt-copy-status" data-prompt-status aria-live="polite"></span></div>
+<textarea class="prompt-text prompt-full-text" data-prompt-text aria-label="Prompt text" readonly>{{ page.prompt | escape }}</textarea>
+</section>

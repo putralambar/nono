@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+const {matches}=require('../assets/js/prompts.js');
+const ieee={title:'One Prompt One Paper: IEEE Conference',category:'Academic writing',description:'Template riset berbasis dataset',tags:'IEEE, Research',text:'Target <<NAMA_CONFERENCE>>.'};
+assert(matches(ieee,'IEEE dataset'));
+assert(matches(ieee,'nama_conference'));
+assert(matches(ieee,'<<NAMA_CONFERENCE>>'));
+assert(matches(ieee,'  IEEE  '));
+assert(matches(ieee,'','Academic writing'));
+assert(!matches(ieee,'','Research methodology'));
+assert(!matches(ieee,'unrelated'));
+assert(!matches(ieee,'IEEE impossible'));
+assert(matches(ieee,'ＩＥＥＥ'));
+console.log('PASS: prompt matching across title, description, category, tags and literal prompt text.');

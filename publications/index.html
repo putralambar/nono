@@ -1,0 +1,9 @@
+---
+layout: default
+title: Publications
+section: publications
+---
+<div class="page-heading"><h1>Publications</h1><div class="button-row"><a class="retro-button" href="{{ '/assets/bib/publications.bib' | relative_url }}" download>↓ Download BibTeX</a><a class="retro-button" href="{{ site.data.profile.scholar }}">Google Scholar ↗</a></div></div>
+<div class="pub-toolbar"><label>Search publications<input data-ui="pub-query" type="search" placeholder="Judul, penulis, jurnal, DOI"></label><label>Year<select data-ui="pub-year"><option value="">All years</option></select></label><label>Type<select data-ui="pub-type"><option value="">All types</option></select></label><button class="retro-button" data-ui="pub-reset" type="button">Reset</button></div>
+<p data-ui="pub-status" class="meta" aria-live="polite">Memuat bibliografi...</p>
+<div data-ui="pub-list"></div><noscript><p>JavaScript diperlukan untuk membaca BibTeX. <a href="{{ '/assets/bib/publications.bib' | relative_url }}">Download publications.bib</a>.</p></noscript>

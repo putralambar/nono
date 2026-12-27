@@ -1,0 +1,7 @@
+---
+layout: default
+title: Projects
+section: projects
+---
+<div class="page-heading"><h1>Projects &amp; applied research</h1></div>
+<div class="project-grid">{% for project in site.projects %}<article class="panel"><img src="{{ '/assets/img/project.png' | relative_url }}" alt=""><span class="badge">{{ project.status | escape }}</span><h2><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h2><p>{{ project.description | escape }}</p><a class="retro-button" href="{{ project.url | relative_url }}">Project details →</a></article>{% endfor %}</div>

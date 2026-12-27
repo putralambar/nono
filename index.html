@@ -1,0 +1,29 @@
+---
+layout: default
+title: My Archive
+section: home
+---
+<div class="hero">
+  <div class="portrait-frame"><img src="{{ '/assets/img/portrait.png' | relative_url }}" alt="Foto profil Nono Heryana" width="144" height="172"></div>
+  <div class="hero-info">
+  <h1>Nono Heryana</h1>
+  <p class="role">Lecturer · Researcher · Information Systems</p>
+  <p class="affiliation">Fakultas Ilmu Komputer<br><strong>Universitas Singaperbangsa Karawang</strong></p>
+  <p class="intro">Minat penelitian: sistem informasi, artificial intelligence, dan computational finance.</p>
+  <div class="button-row"><a class="retro-button primary" href="{{ '/publications/' | relative_url }}">Buka publikasi →</a><a class="retro-button" href="{{ '/about/' | relative_url }}">Profil akademik</a></div></div>
+</div>
+<div class="summary-strip"><div><strong data-publication-count>…</strong><small>Publikasi</small></div><div><strong>{{ site.posts.size }}</strong><small>Artikel</small></div><div><strong>{{ site.projects.size }}</strong><small>Proyek/kajian</small></div><div><strong>{{ site.notes.size }}</strong><small>Lecture notes</small></div><div><strong>{{ site.books.size }}</strong><small>Buku terbit</small></div><div><strong>{{ site.prompts.size }}</strong><small>Prompts</small></div></div>
+<section><h2 class="section-title"><img src="{{ '/assets/img/folder.png' | relative_url }}" alt=""> Folders</h2>
+<div class="folder-grid">
+<a href="{{ '/research/' | relative_url }}"><img src="{{ '/assets/img/research.png' | relative_url }}" alt=""><div><strong>Research</strong></div><b>›</b></a>
+<a href="{{ '/publications/' | relative_url }}"><img src="{{ '/assets/img/paper.png' | relative_url }}" alt=""><div><strong>Publications</strong></div><b>›</b></a>
+<a href="{{ '/books/' | relative_url }}"><img src="{{ '/assets/img/books.png' | relative_url }}" alt=""><div><strong>Books</strong></div><b>›</b></a>
+<a href="{{ '/articles/' | relative_url }}"><img src="{{ '/assets/img/note.png' | relative_url }}" alt=""><div><strong>Articles</strong></div><b>›</b></a>
+<a href="{{ '/projects/' | relative_url }}"><img src="{{ '/assets/img/project.png' | relative_url }}" alt=""><div><strong>Projects</strong></div><b>›</b></a>
+<a href="{{ '/teaching/' | relative_url }}"><img src="{{ '/assets/img/book.png' | relative_url }}" alt=""><div><strong>Lecture Notes</strong></div><b>›</b></a>
+<a href="{{ '/prompts/' | relative_url }}"><img src="{{ '/assets/img/prompt.png' | relative_url }}" alt=""><div><strong>Prompts</strong></div><b>›</b></a>
+<a href="{{ '/contact/' | relative_url }}"><img src="{{ '/assets/img/mail.png' | relative_url }}" alt=""><div><strong>Contact</strong></div><b>›</b></a>
+</div></section>
+<section class="latest"><div class="heading-row"><h2 class="section-title"><img src="{{ '/assets/img/paper.png' | relative_url }}" alt=""> Recent publications</h2><a href="{{ '/publications/' | relative_url }}">View all →</a></div><div data-ui="recent-publications" aria-live="polite"><p>Memuat bibliografi...</p></div><noscript><p><a href="{{ '/assets/bib/publications.bib' | relative_url }}">Unduh bibliografi BibTeX.</a></p></noscript></section>
+<section><h2 class="section-title"><img src="{{ '/assets/img/note.png' | relative_url }}" alt=""> Latest articles</h2><div class="file-list">{% for post in site.posts limit: 3 %}<a href="{{ post.url | relative_url }}"><img src="{{ '/assets/img/note.png' | relative_url }}" alt=""><div><strong>{{ post.title | escape }}</strong><small>{{ post.description | escape }}</small></div><time>{{ post.date | date: "%Y-%m-%d" }}</time></a>{% endfor %}</div></section>
+<div class="footnote">© {{ site.time | date: '%Y' }} Nono Heryana</div>
