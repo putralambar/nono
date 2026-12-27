@@ -1,4 +1,3 @@
 # Nono Desktop
 
-Situs akademik personal Nono Heryana, Universitas Singaperbangsa Karawang. Desain desktop retro orisinal, terinspirasi antarmuka komputer era Windows 95 dan proyek Jekyll [Hikikomori](https://github.com/yongddeng/yongddeng.github.io). Tidak memakai logo, ikon, atau kode proprietari sistem operasi.
-
+Nono Heryana’s personal academic website, featuring an original retro desktop design inspired by the Windows 95-era computer interface and the [Hikikomori](https://github.com/yongddeng/yongddeng.github.io) Jekyll project.
