@@ -1,0 +1,59 @@
+[
+
+{"title": "Temporal validation untuk prediksi pasar keuangan", "description": "Mengapa evaluasi model financial time series harus mengikuti urutan informasi yang benar.", "category": "Research methodology", "tags": [], "text": null, "url": "/articles/2026/12/20/temporal-validation/"},
+
+{"title": "Membangun bibliografi penelitian yang reproducible", "description": "Praktik mengelola BibTeX, DOI, dan identitas publikasi secara konsisten.", "category": "Scientific writing", "tags": [], "text": null, "url": "/articles/2026/12/18/bibliografi-reproducible/"},
+
+{"title": "Keamanan informasi bukan sekadar perangkat keamanan", "description": "Hubungan antara kontrol teknis, proses organisasi, risiko, dan bukti audit.", "category": "Information systems", "tags": [], "text": null, "url": "/articles/2026/12/16/security-governance/"},
+
+{"title": "Jaringan komputer: OSI, TCP/IP, dan pengalamatan", "description": "Dasar komunikasi jaringan, pengalamatan IP, subnetting, dan diagnosis konektivitas.", "category": "Computer Networks", "tags": [], "text": null, "url": "/teaching/01-computer-networks/"},
+
+{"title": "Sistem operasi: proses, memori, dan penyimpanan", "description": "Ringkasan arsitektur OS dan pengelolaan sumber daya komputasi.", "category": "Operating Systems", "tags": [], "text": null, "url": "/teaching/02-operating-systems/"},
+
+{"title": "Keamanan sistem informasi: CIA dan risk assessment", "description": "Prinsip dasar confidentiality, integrity, availability, dan evaluasi risiko.", "category": "Information Security", "tags": [], "text": null, "url": "/teaching/03-information-security/"},
+
+{"title": "Pengantar Big Data dan pipeline analitik", "description": "Karakteristik data, ingestion, storage, processing, dan evaluasi kualitas.", "category": "Big Data", "tags": [], "text": null, "url": "/teaching/04-big-data/"},
+
+{"title": "Machine learning: baseline dan validasi model", "description": "Alur pemodelan, train-test split, evaluasi klasifikasi, serta data leakage.", "category": "Data Science", "tags": [], "text": null, "url": "/teaching/05-machine-learning/"},
+
+{"title": "Financial analytics: return, volatilitas, dan risiko", "description": "Dasar analisis deret waktu finansial dan pengukuran risiko.", "category": "Computational Finance", "tags": [], "text": null, "url": "/teaching/06-financial-analytics/"},
+
+{"title": "Academic information system integration", "description": "Rancangan sinkronisasi sistem akademik dan learning management system.", "category": "Software engineering", "tags": [], "text": null, "url": "/projects/academic-integration/"},
+
+{"title": "Digital archives with OwnCloud", "description": "Kajian implementasi cloud storage untuk pengelolaan arsip perpustakaan.", "category": "Information systems", "tags": [], "text": null, "url": "/projects/digital-archive/"},
+
+{"title": "Fintech equity market performance", "description": "Evaluasi risiko dan kinerja saham fintech Amerika Serikat pascapandemi.", "category": "Financial analytics", "tags": [], "text": null, "url": "/projects/fintech-market/"},
+
+{"title": "Systemic risk and volatility forecasting", "description": "Analisis volatilitas dan keterhubungan bank milik negara di Indonesia.", "category": "Financial analytics", "tags": [], "text": null, "url": "/projects/systemic-risk/"},
+
+{"title": "Risk-based vulnerability prioritization", "description": "Rancangan kajian pemeringkatan kerentanan dengan data publik CISA KEV dan EPSS.", "category": "Cybersecurity analytics", "tags": [], "text": null, "url": "/projects/vulnerability-prioritization/"},
+
+{"title": "User Experience Perangkat Lunak Modern", "description": "Pembahasan pengalaman pengguna dalam desain perangkat lunak, riset pengguna, prototipe, pengujian, aksesibilitas, dan tantangan desain digital.", "category": "Book / User experience", "tags": [], "text": null, "url": "/books/01-user-experience-modern/"},
+
+{"title": "Pemasaran Pariwisata", "description": "Buku referensi tentang pemasaran di sektor pariwisata.", "category": "Book / Pariwisata", "tags": [], "text": null, "url": "/books/02-pemasaran-pariwisata/"},
+
+{"title": "Konsep dan Teori Desain User Experience Perangkat Lunak", "description": "Buku referensi mengenai konsep dan teori perancangan pengalaman pengguna perangkat lunak.", "category": "Book / User experience", "tags": [], "text": null, "url": "/books/03-konsep-desain-ux/"},
+
+{"title": "Prinsip Sistem Operasi", "description": "Landasan sistem operasi, pengelolaan proses, sinkronisasi, penyimpanan, memori, keamanan, dan sistem terdistribusi.", "category": "Book / Sistem operasi", "tags": [], "text": null, "url": "/books/04-prinsip-sistem-operasi/"},
+
+{"title": "Teknik Penulisan Karya Ilmiah", "description": "Panduan tentang karakteristik penelitian, peran penulis ilmiah, dan penyusunan kajian pustaka.", "category": "Book / Metodologi penelitian", "tags": [], "text": null, "url": "/books/05-teknik-penulisan-karya-ilmiah/"},
+
+{"title": "Multimedia Interaktif: Dampak Multimedia Interaktif Terhadap Hasil Belajar", "description": "Buku mengenai perancangan multimedia pembelajaran dan penggunaan teknologi pendidikan.", "category": "Book / Teknologi pendidikan", "tags": [], "text": null, "url": "/books/06-multimedia-interaktif/"},
+
+{"title": "Metodologi Penelitian Kuantitatif: Dengan Aplikasi IBM SPSS", "description": "Pembahasan rancangan penelitian kuantitatif, teknik sampling, validitas, reliabilitas, dan penggunaan IBM SPSS.", "category": "Book / Metodologi penelitian", "tags": [], "text": null, "url": "/books/07-metodologi-kuantitatif/"},
+
+{"title": "Logika Informatika", "description": "Pengantar logika proposisional, logika predikat, penalaran, aljabar Boolean, dan sistem bilangan.", "category": "Book / Informatika", "tags": [], "text": null, "url": "/books/08-logika-informatika/"},
+
+{"title": "Metode dan Penerapan Sistem Pakar", "description": "Konsep sistem pakar dan pendekatan inferensi, pengembangan aplikasi, serta metode komputasi pendukung.", "category": "Book / Kecerdasan buatan", "tags": [], "text": null, "url": "/books/09-sistem-pakar/"},
+
+{"title": "Pengantar Manajemen Bisnis", "description": "Buku referensi pengantar manajemen bisnis.", "category": "Book / Manajemen", "tags": [], "text": null, "url": "/books/10-pengantar-manajemen-bisnis/"},
+
+{"title": "Pengenalan Dasar Jaringan Komputer", "description": "Buku ajar yang memperkenalkan dasar jaringan komputer.", "category": "Book / Jaringan komputer", "tags": [], "text": null, "url": "/books/11-jaringan-komputer/"},
+
+{"title": "Rekayasa Perangkat Lunak: Konsep, Metode, dan Praktik Terbaik", "description": "Buku referensi mengenai konsep dan metode rekayasa perangkat lunak.", "category": "Book / Rekayasa perangkat lunak", "tags": [], "text": null, "url": "/books/12-rekayasa-perangkat-lunak/"},
+
+{"title": "One Prompt One Paper: IEEE Conference", "description": "Template awal untuk menentukan kajian berbasis dataset dan target konferensi IEEE.", "category": "Academic writing", "tags": ["IEEE,","Research,","Dataset"], "text": "Dari dataset yang saya berikan, bantu saya melakukan <<JENIS_KAJIAN_ATAU_ANALISIS>> untuk mendukung penulisan artikel conference IEEE dengan target <<NAMA_CONFERENCE>>, yang berfokus pada bidang <<BIDANG_CONFERENCE>>.\n\nTentukan satu judul artikel yang spesifik, ilmiah, dan sesuai dengan karakter conference tersebut.", "url": "/prompts/one-prompt-one-paper-ieee/"},
+
+{"title": "Scientific Manuscript: Scopus Q1", "description": "Instruksi awal untuk menyusun manuskrip ilmiah berbasis dataset dan hasil analisis.", "category": "Research methodology", "tags": ["Scopus,","Manuscript,","Reviewer"], "text": "Bertindaklah sebagai peneliti senior, akademisi internasional, dan reviewer jurnal bereputasi Scopus Q1 dengan kompetensi tinggi dalam metodologi penelitian, analisis empiris, pengembangan teori, dan penulisan ilmiah. Susun artikel ilmiah berkualitas publikasi internasional dengan mengacu secara ketat pada dataset, hasil analisis, tabel, visualisasi, metode penelitian, dan dokumen pendukung yang telah disediakan.", "url": "/prompts/scopus-q1-manuscript/"}
+
+]

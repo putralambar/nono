@@ -1,0 +1,14 @@
+---
+layout: default
+title: Tetris Blocks
+section: games
+---
+<div class="game-app tetris-app" data-game="tetris" data-game-icon="books">
+  <div class="game-header"><img src="{{ '/assets/img/books.png' | relative_url }}" alt=""><div><h1>Tetris Blocks</h1><p>Susun balok dan tutup baris penuh.</p></div></div>
+  <div class="game-toolbar arcade-toolbar"><button type="button" class="retro-button" data-game-ui="new">New game</button></div>
+  <div class="game-scoreboard"><div><small>Score</small><strong data-game-ui="score">00</strong></div><div><small>Best</small><strong data-game-ui="best">00</strong></div><div><small>Controls</small><strong>Arrows</strong></div></div>
+  <canvas class="tetris-board" data-game-ui="board" tabindex="0" aria-label="Papan Tetris Blocks"></canvas>
+  <p class="game-feedback" data-game-ui="status" role="status">Susun balok dan tutup baris penuh.</p>
+  <p class="game-instruction">Panah: kiri/kanan bergerak, bawah turun, atas atau spasi memutar.</p>
+  <a class="game-back" href="{{ '/games/' | relative_url }}">← Game Room</a>
+</div>

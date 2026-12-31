@@ -45,4 +45,7 @@
 .ttt-board{width:min(100%,300px);aspect-ratio:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:5px;margin:0 auto;padding:6px;background:#9dafa3;border:3px solid;border-color:#66796f #fff #fff #66796f}
 .ttt-cell{min-width:0;min-height:0;background:#dce3cf;color:#294e58;font:bold clamp(32px,12vw,68px) 'Courier New',monospace;border:2px solid;border-color:#fff #718278 #718278 #fff;border-radius:0;cursor:pointer}
 .ttt-cell.mark-X{color:#315e74;background:#edf0df}.ttt-cell.mark-O{color:#9a5547;background:#e8ddc3}.ttt-cell:disabled{cursor:default}
+.arcade-board{display:block;width:min(100%,360px);aspect-ratio:3/4;margin:0 auto;border:3px solid;border-color:#718078 #eef4e5 #eef4e5 #718078;background:#7db1ad;touch-action:none;image-rendering:pixelated}
+.arcade-toolbar{justify-content:center}
+.tetris-board{width:min(100%,300px);aspect-ratio:1/2;display:block;margin:0 auto;border:3px solid;border-color:#718078 #eef4e5 #eef4e5 #718078;background:#263f43;touch-action:none}
 @media(max-width:540px){.game-room-list>a{grid-template-columns:37px minmax(0,1fr);gap:8px;padding:9px}.game-room-list img{width:34px;height:34px}.game-room-list .retro-button{grid-column:2;justify-self:start}.game-header img{width:32px;height:32px}.game-scoreboard small{font-size:9px}.game-scoreboard strong{font-size:1.18rem}.sweep-board{max-width:320px}.memory-board{max-width:310px}}

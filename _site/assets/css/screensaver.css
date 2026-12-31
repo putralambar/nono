@@ -1,0 +1,10 @@
+/* Full viewport only: never requests OS/browser fullscreen permission. */
+#screensaver{position:fixed;inset:0;z-index:2147483647;background:#000;overflow:hidden;cursor:none;outline:none;touch-action:none;user-select:none}
+#screensaver[hidden]{display:none!important}
+#screensaver canvas{display:block;width:100%;height:100%}
+.saver-options{display:grid;grid-template-columns:minmax(0,1fr) minmax(105px,.6fr) auto;gap:8px;align-items:end}
+.saver-options label{display:flex;flex-direction:column;gap:4px;font-size:.76rem;font-weight:600;color:#294c52}
+.saver-options select{width:100%;max-width:100%;min-height:29px;border-radius:0;padding:3px 6px}
+.saver-options .retro-button{white-space:nowrap;min-height:29px}
+.saver-hint{margin:8px 0 0;color:#51665d;font-size:.72rem;line-height:1.4}
+@media(max-width:500px){.saver-options{grid-template-columns:1fr 1fr}.saver-options .retro-button{grid-column:1/-1;justify-self:start}}

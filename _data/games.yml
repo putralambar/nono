@@ -23,3 +23,28 @@
   icon: calendar
   genre: Strategy puzzle
   description: Susun tiga tanda sebelum lawan komputer melakukannya.
+- title: Flappy Flight
+  url: /games/flappy-flight/
+  icon: mail
+  genre: Arcade
+  description: Terbangkan pesawat melewati celah menara gedung.
+- title: Sky 1945
+  url: /games/sky-1945/
+  icon: research
+  genre: Shoot 'em up
+  description: Kendalikan pesawat tempur dan hancurkan gelombang musuh.
+- title: Tetris Blocks
+  url: /games/tetris-blocks/
+  icon: books
+  genre: Falling-block puzzle
+  description: Susun balok, tutup baris penuh, dan pertahankan papan tetap kosong.
+- title: Neon Pong
+  url: /games/neon-pong/
+  icon: chart
+  genre: Table arcade
+  description: Kembalikan bola melawan lawan komputer dalam laga Pong retro.
+- title: Brick Breaker
+  url: /games/brick-breaker/
+  icon: project
+  genre: Breakout arcade
+  description: Hancurkan semua batu bata dengan raket dan bola yang memantul.

@@ -34,4 +34,7 @@ assert(G.canMove2048([[2,4],[4,2],[0,0],[0,0]])===true);
 assert.equal(G.ticWinner(['X','X','X',null,null,null,null,null,null]),'X');
 assert.equal(G.ticWinner(['O',null,null,'O',null,null,'O',null,null]),'O');
 let deterministic=0;const ai=G.ticComputer(['X','X',null,null,'O',null,null,null,null],()=>{deterministic++;return 0;});assert.equal(ai,2);
-console.log('PASS: Signal Sweep safety, clues and flood; Data Trail growth, steering, walls and collision; Memory Tiles pairs; Pixel 2048 merges and board logic; Tic-Tac-Toe wins and computer moves.');
+assert(G.rectHit({x:10,y:10,w:20,h:20},{x:25,y:25,w:20,h:20}));
+assert(!G.rectHit({x:10,y:10,w:20,h:20},{x:31,y:31,w:20,h:20}));
+assert.deepEqual(G.rotateMatrix([[1,2],[3,4]]),[[3,1],[4,2]]);
+console.log('PASS: Games, arcade collision, and matrix rotation.');

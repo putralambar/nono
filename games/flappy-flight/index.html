@@ -1,0 +1,14 @@
+---
+layout: default
+title: Flappy Flight
+section: games
+---
+<div class="game-app flappy-app" data-game="flappy" data-game-icon="mail">
+  <div class="game-header"><img src="{{ '/assets/img/mail.png' | relative_url }}" alt=""><div><h1>Flappy Flight</h1><p>Terbang melewati celah menara gedung.</p></div></div>
+  <div class="game-toolbar arcade-toolbar"><button type="button" class="retro-button" data-game-ui="play">Start / flap</button><button type="button" class="retro-button" data-game-ui="new">New game</button></div>
+  <div class="game-scoreboard"><div><small>Score</small><strong data-game-ui="score">00</strong></div><div><small>Best</small><strong data-game-ui="best">00</strong></div><div><small>Control</small><strong>Tap</strong></div></div>
+  <canvas class="arcade-board" data-game-ui="board" tabindex="0" aria-label="Papan Flappy Flight"></canvas>
+  <p class="game-feedback" data-game-ui="status" role="status">Tekan Start atau layar untuk terbang.</p>
+  <p class="game-instruction">Klik, sentuh, atau tekan tombol untuk mengepak.</p>
+  <a class="game-back" href="{{ '/games/' | relative_url }}">← Game Room</a>
+</div>

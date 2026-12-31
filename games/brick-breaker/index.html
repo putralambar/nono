@@ -1,0 +1,13 @@
+---
+layout: default
+title: Brick Breaker
+section: games
+---
+<div class="game-app brick-app" data-game="brickBreaker" data-game-icon="project">
+  <div class="game-header"><img src="{{ '/assets/img/project.png' | relative_url }}" alt=""><div><h1>Brick Breaker</h1><p>Hancurkan semua batu bata dengan bola yang memantul.</p></div></div>
+  <div class="game-toolbar arcade-toolbar"><button type="button" class="retro-button" data-game-ui="new">New game</button></div>
+  <div class="game-scoreboard"><div><small>Score</small><strong data-game-ui="score">00</strong></div><div><small>Best</small><strong data-game-ui="best">00</strong></div><div><small>Controls</small><strong>Pointer</strong></div></div>
+  <canvas class="arcade-board" data-game-ui="board" tabindex="0" aria-label="Papan Brick Breaker"></canvas>
+  <p class="game-feedback" data-game-ui="status" role="status">Hancurkan semua batu bata.</p>
+  <a class="game-back" href="{{ '/games/' | relative_url }}">← Game Room</a>
+</div>
