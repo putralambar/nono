@@ -13,3 +13,13 @@
   icon: memory
   genre: Matching puzzle
   description: Temukan pasangan ikon dengan jumlah langkah seminimal mungkin.
+- title: Pixel 2048
+  url: /games/pixel-2048/
+  icon: chart
+  genre: Number puzzle
+  description: Gabungkan ubin bernilai sama untuk mencapai angka 2048.
+- title: Tic-Tac-Toe
+  url: /games/tic-tac-toe/
+  icon: calendar
+  genre: Strategy puzzle
+  description: Susun tiga tanda sebelum lawan komputer melakukannya.

@@ -26,4 +26,12 @@ assert.equal(G.trailStep({...trail,body:[111,110,109]},'right',rng).outcome,'col
 assert.equal(G.trailStep({...trail,walls:[103]},'right',rng).outcome,'collision');
 assert.equal(G.trailStep(trail,'up',rng).body[0],86);
 const cards=G.memoryDeck(rng);assert.equal(cards.length,16);for(let i=0;i<8;i++)assert.equal(cards.filter(x=>x===i).length,2);
-console.log('PASS: Signal Sweep safety, clues and flood; Data Trail growth, steering, walls and collision; Memory Tiles pairs.');
+assert.equal(G.slide2048([2,2,2,2]).join(','),'4,4,0,0');
+assert.equal(G.slide2048([2,2,4,4]).join(','),'4,8,0,0');
+const board2048=[[2,0,2,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+const moved2048=G.move2048(board2048,'left');assert.equal(moved2048.changed,true);assert.equal(moved2048.board[0].join(','),'4,0,0,0');
+assert(G.canMove2048([[2,4],[4,2],[0,0],[0,0]])===true);
+assert.equal(G.ticWinner(['X','X','X',null,null,null,null,null,null]),'X');
+assert.equal(G.ticWinner(['O',null,null,'O',null,null,'O',null,null]),'O');
+let deterministic=0;const ai=G.ticComputer(['X','X',null,null,'O',null,null,null,null],()=>{deterministic++;return 0;});assert.equal(ai,2);
+console.log('PASS: Signal Sweep safety, clues and flood; Data Trail growth, steering, walls and collision; Memory Tiles pairs; Pixel 2048 merges and board logic; Tic-Tac-Toe wins and computer moves.');

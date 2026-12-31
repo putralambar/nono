@@ -1,0 +1,13 @@
+---
+layout: default
+title: Tic-Tac-Toe
+section: games
+---
+<div class="game-app ttt-app" data-game="ttt" data-game-icon="calendar">
+  <div class="game-header"><img src="{{ '/assets/img/calendar.png' | relative_url }}" alt=""><div><h1>Tic-Tac-Toe</h1><p>Kamu X, lawan komputer O. Susun tiga tanda berturut-turut.</p></div></div>
+  <div class="game-toolbar"><button type="button" class="retro-button" data-game-ui="new">New round</button><button type="button" class="retro-button" data-game-ui="reset">Reset score</button></div>
+  <div class="game-scoreboard"><div><small>You / X</small><strong data-game-ui="x-score">00</strong></div><div><small>Computer / O</small><strong data-game-ui="o-score">00</strong></div><div><small>Draw</small><strong data-game-ui="draw-score">00</strong></div></div>
+  <div class="ttt-board" data-game-ui="board" aria-label="Papan Tic-Tac-Toe"></div>
+  <p class="game-feedback" data-game-ui="status" role="status">Giliran kamu: X</p>
+  <a class="game-back" href="{{ '/games/' | relative_url }}">← Game Room</a>
+</div>
