@@ -43,3 +43,23 @@
   icon: project
   genre: Breakout arcade
   description: Hancurkan semua batu bata dengan raket dan bola yang memantul.
+- title: Multiplayer Pong
+  url: /games/pong/
+  icon: project
+  genre: Arcade
+  description: Bermain Pong melawan lawan atau lawan komputer dalam satu layar.
+- title: Slot Machine
+  url: /games/slots/
+  icon: mail
+  genre: Casino
+  description: Putar mesin slot digital dan kumpulkan kombinasi simbol.
+- title: Snake
+  url: /games/snake/
+  icon: memory
+  genre: Arcade
+  description: Kendalikan ular, kumpulkan makanan, dan hindari tabrakan.
+- title: Wishly
+  url: /games/wishly/
+  icon: calendar
+  genre: Utility
+  description: Kelola wishlist, anggaran, mata uang, dan negara tujuan.
