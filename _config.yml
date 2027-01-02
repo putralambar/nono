@@ -1,8 +1,8 @@
 title: "Nono Heryana"
 description: "Academic home of Nono Heryana: research, publications, and teaching."
 lang: id
-url: "https://putralambar.github.io/win95-Jekyll-Theme/"
-baseurl: ""
+url: "https://putralambar.github.io"
+baseurl: "/win95-Jekyll-Theme/"
 timezone: Asia/Jakarta
 markdown: kramdown
 permalink: /articles/:year/:month/:day/:title/
